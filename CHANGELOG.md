@@ -7,7 +7,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
-_(no unreleased changes yet)_
+### Security
+
+- **`mariadb:11.4` was rebuilt upstream**; the pin moved from `sha256:3142de550b6c…` to `sha256:221c31c85c22…`. Same version, same tag, a rebuilt base image — the usual shape of a security fix in a base layer.
+- **`owncloud/server:11.1.0` was rebuilt upstream**; the pin moved from `sha256:76bca23e1743…` to `sha256:e60675136571…`. Same version, same tag, a rebuilt base image — the usual shape of a security fix in a base layer.
 
 ## [1.9.50] - 2026-12-02
 
