@@ -7,6 +7,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+_(no unreleased changes yet)_
+
+## [1.9.50] - 2026-12-02
+
 ### Security
 
 - **`owncloud/server:11.1.0` was rebuilt upstream**; the pin moved from `sha256:360b28256b9b…` to `sha256:76bca23e1743…`. Same version, same tag, a rebuilt base image — the usual shape of a security fix in a base layer.
@@ -634,7 +638,8 @@ v1.2.0.
   deploy-and-test job that boots the stack and requires `status.php` to
   report `installed:true` through Traefik.
 
-[Unreleased]: https://github.com/heyvaldemar/owncloud-traefik-letsencrypt-docker-compose/compare/v1.9.49...HEAD
+[Unreleased]: https://github.com/heyvaldemar/owncloud-traefik-letsencrypt-docker-compose/compare/v1.9.50...HEAD
+[1.9.50]: https://github.com/heyvaldemar/owncloud-traefik-letsencrypt-docker-compose/compare/v1.9.49...v1.9.50
 [1.9.49]: https://github.com/heyvaldemar/owncloud-traefik-letsencrypt-docker-compose/compare/v1.9.48...v1.9.49
 [1.9.48]: https://github.com/heyvaldemar/owncloud-traefik-letsencrypt-docker-compose/compare/v1.9.47...v1.9.48
 [1.9.47]: https://github.com/heyvaldemar/owncloud-traefik-letsencrypt-docker-compose/compare/v1.9.46...v1.9.47
