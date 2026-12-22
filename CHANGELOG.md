@@ -7,9 +7,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
-### Security
-
-- **`owncloud/server:11.1.0` was rebuilt upstream**; the pin moved from `sha256:c93ae717d9cd…` to `sha256:37d497ba340b…`. Same version, same tag, a rebuilt base image — the usual shape of a security fix in a base layer.
+_(no unreleased changes yet)_
 
 ## [1.9.58] - 2026-12-21
 
